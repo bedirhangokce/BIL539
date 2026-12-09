@@ -1,0 +1,5 @@
+split,flights,delay_rate,mean_dep_delay,median_dep_delay
+train,286647.0,0.2405,16.2927,-2.0
+val,70260.0,0.1792,11.0537,-3.0
+test,67707.0,0.148,6.3312,-4.0
+all,424614.0,0.2156,13.8374,-2.0
