@@ -1,0 +1,19 @@
+{
+  "best_params": {
+    "objective": "binary",
+    "learning_rate": 0.021823677834095213,
+    "num_leaves": 43,
+    "min_child_samples": 65,
+    "feature_fraction": 0.4193841249617559,
+    "bagging_fraction": 0.6037409648868736,
+    "bagging_freq": 1,
+    "lambda_l2": 0.003030645748328397,
+    "verbose": -1,
+    "num_threads": 0,
+    "cat_smooth": 36.24017311756535,
+    "min_data_per_group": 25
+  },
+  "best_val_pr_auc": 0.5012668410344305,
+  "n_trials": 30,
+  "search_sec": 815.2623467445374
+}

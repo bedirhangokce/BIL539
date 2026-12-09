@@ -1,0 +1,12 @@
+{
+  "trees": 895,
+  "total_leaves": 38485,
+  "parameters": 76075,
+  "model_file_kb": 4296.6552734375,
+  "inference_ms_per_1000_flights": 53.96191257261189,
+  "test_rows": 67707,
+  "feature_build_sec_5_horizons": 23.355631589889526,
+  "peak_rss_mb": 3247.7734375,
+  "cpu": "2 vCPU (cloud container), no GPU",
+  "cost": "$0 (CPU only, open data)"
+}

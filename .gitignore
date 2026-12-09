@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 results/test_predictions.parquet
+results/pr2/*.parquet

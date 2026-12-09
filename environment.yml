@@ -12,3 +12,4 @@ dependencies:
   - pip
   - pip:
       - pyreadr>=0.5
+      - optuna>=4.0
